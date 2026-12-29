@@ -6,6 +6,13 @@ Guardrails para aplicações LLM: detecção de **prompt injection**, allowlist
 de ferramentas, redação de segredos na saída e prompt com contexto delimitado.
 Stdlib only — zero dependências externas.
 
+## Em 30 segundos
+
+- **Problema:** entrada maliciosa pode desviar o LLM e saída pode vazar segredo.
+- **Decisão:** detectar padrões de injection (EN/PT), restringir ferramentas a allowlist, redigir segredos/tokens e isolar contexto não confiável.
+- **Prova:** 10 testes offline cobrindo detecção, allowlist, redação de segredo literal e formato de token.
+- **Limitação:** detecção por regex; não substitui defesa em profundidade (sandbox, permissões mínimas, revisão humana).
+
 ## Como rodar
 
 ```bash
