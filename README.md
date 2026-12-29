@@ -1,6 +1,7 @@
 # prompt-injection-guard
 
 [![CI](https://github.com/M2-Labor/snippet_prompt-injection-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_prompt-injection-guard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-10%20passed-brightgreen)
 
 Guardrails para aplicações LLM: detecção de **prompt injection**, allowlist
 de ferramentas, redação de segredos na saída e prompt com contexto delimitado.
